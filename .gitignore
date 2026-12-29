@@ -3,3 +3,4 @@ pycache/
 .pytest_cache/
 .env
 *.pyc
+security-report.txt
