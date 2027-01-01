@@ -82,11 +82,13 @@ cd advanced-ci-cd
 
 ### Initial Deployment
 
+```bash
 docker run -d \
   --name advanced-production \
   -p 127.0.0.1:8092:5000 \
   --restart unless-stopped \
   lutfullahkhan13/advanced-ci-cd:latest
+```
 ### Verify the application
 ```bash
 curl -fsS http://127.0.0.1:8092
